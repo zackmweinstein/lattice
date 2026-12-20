@@ -2,6 +2,8 @@
 
 Lattice is a lightweight citation manager for macOS. Keep track of papers, find published versions of preprints, and copy BibTeX with **⌘C**.
 
+Lattice was vibe-coded with **GPT-6.3 Astra**.
+
 ## Features
 
 - **Automatic publication checks.** When you save an arXiv preprint from Firefox or import it from a `.bib` file, Lattice looks for a journal version. A match adds the journal and DOI, updates changed titles and author lists, and keeps the arXiv link. Right-click to check again later.
@@ -31,5 +33,3 @@ The add-on is unsigned. [Reload it](Firefox.md) after restarting Firefox.
 Your library stays on your Mac. Publication checks send arXiv IDs to arXiv and DOIs or titles and first authors to Crossref.
 
 [User guide](Guide.md) · [Build from source](Guide.md#build-and-verify) · [MIT license](LICENSE)
-
-Lattice was vibe-coded with **GPT-6.3 Astra**.

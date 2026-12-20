@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Save to Lattice</title>
+<style>
+  body {
+    margin: 0; width: 310px; color: #f1f6ff; background: #131c2d;
+    font: 13px/1.4 system-ui, sans-serif;
+  }
+  main { display: flex; gap: 13px; align-items: flex-start; padding: 17px; }
+  img { margin-top: 1px; }
+  strong { display: block; font-size: 14px; color: #a8c9ff; }
+  .error { color: #ffadba; }
+  p {
+    margin: 4px 0 0; overflow-wrap: anywhere; display: -webkit-box;
+    -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  small { display: block; color: #a9bdd8; font-size: 12px; margin-top: 5px; }
+  small:empty { display: none; }
+</style>
+<main role="status" aria-live="polite">
+  <img src="layers.svg" alt="" width="26" height="26">
+  <div>
+    <strong>Saving to Lattice…</strong>
+    <p>Reading paper details</p>
+    <small></small>
+  </div>
+</main>
+<script src="popup.js"></script>
+</html>

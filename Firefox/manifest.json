@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Save to Lattice",
+  "version": "1.0.0",
+  "description": "Save the current paper to Lattice on your Mac. Check arXiv papers for a journal version with Crossref.",
+  "icons": { "48": "layers.svg", "96": "layers.svg" },
+  "action": {
+    "default_title": "Save to Lattice",
+    "default_icon": "layers.svg",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "nativeMessaging"],
+  "host_permissions": ["https://arxiv.org/*", "https://api.crossref.org/*"],
+  "background": { "scripts": ["metadata.js", "save.js"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "capture@lattice.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["websiteContent", "browsingActivity"] }
+    }
+  }
+}

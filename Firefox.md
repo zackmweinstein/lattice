@@ -10,7 +10,11 @@
 
 ## Save a paper
 
-Click the stacked blue layers on an arXiv abstract or APS journal article. The popup reports whether Lattice added, updated, or already had the paper. The toolbar badge shows ✓ or !. On failure, try the article’s abstract page. The extension can also use standard citation metadata on other journal pages.
+Open the paper’s article or abstract page and click the stacked blue layers. The popup reports whether Lattice added, updated, or already had the paper. The toolbar badge shows ✓ or !.
+
+The add-on reads standard citation metadata on journal websites. It can save a paper directly when the page provides the title, authors and journal, or use an embedded DOI to look up missing details through Crossref. Coverage varies by page. If the site exposes too little information, try its BibTeX export and paste it into Lattice with **⌘V**.
+
+arXiv and APS also have special handling for PDF links. On other sites, use the article page. These examples from [Quantum](https://quantum-journal.org/papers/q-2018-08-06-79/) and [PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000308) include the metadata Lattice needs.
 
 To check both paths, save [Hasan and Kane on arXiv](https://arxiv.org/abs/1002.3895) and then [the APS publication](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.3045). When the DOI is available, the same entry should be selected both times. Double-click to open the journal or right-click to open arXiv.
 

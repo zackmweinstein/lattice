@@ -1,6 +1,14 @@
 # Lattice
 
-A lightweight citation manager for macOS. Save papers from arXiv and APS journals, organize them in folders, and keep notes. Select one or more papers and press **⌘C** to copy their BibTeX, or export a whole folder as a `.bib` file.
+Lattice is a lightweight citation manager for macOS. Keep track of papers, find published versions of preprints, and copy BibTeX with **⌘C**.
+
+## Features
+
+- **Automatic publication checks.** When you save an arXiv preprint from Firefox or import it from a `.bib` file, Lattice looks for a journal version. A match adds the journal and DOI, updates changed titles and author lists, and keeps the arXiv link. Right-click to check again later.
+- **One-click saving from Firefox.** Save papers from arXiv, APS journals, and [other journal sites](Firefox.md#save-a-paper) that provide standard citation metadata.
+- **Customizable BibTeX.** Choose which fields to include and how to generate citation keys. Copy one or more entries at once, or export a whole folder as a `.bib` file.
+- **Duplicate detection.** Import the same paper again to fill in missing details while keeping your notes and folder memberships.
+- **A searchable local library.** Organize papers in multiple nested folders, add notes, and read titles and abstracts with basic LaTeX formatting. Lattice saves links and skips PDF downloads.
 
 ![Lattice showing a sample library, folders and paper details](Previews/Library.png)
 
@@ -20,7 +28,7 @@ Requires **Apple silicon** and **macOS 14 or later**.
 
 The add-on is unsigned. [Reload it](Firefox.md) after restarting Firefox.
 
-Your library stays on your Mac. Lattice saves links and skips PDF downloads. Publication checks send arXiv IDs to arXiv and DOIs or titles and first authors to Crossref.
+Your library stays on your Mac. Publication checks send arXiv IDs to arXiv and DOIs or titles and first authors to Crossref.
 
 [User guide](Guide.md) · [Build from source](Guide.md#build-and-verify) · [MIT license](LICENSE)
 
